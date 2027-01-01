@@ -37,7 +37,7 @@ const team = [
   {
     "name": "Uday Pratap Singh",
     "photo": "assets/images/uday.webp",
-    "portfolio":https://udaypratapsingh.vercel.app/",
+    "portfolio": "https://udaypratapsingh.vercel.app/",
     "linkedin": "https://www.linkedin.com/in/uday-pratap-singh-8a0a40375/",
     "github": "https://github.com/Uday-6145",
     "instagram": ""
