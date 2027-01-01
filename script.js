@@ -4,7 +4,7 @@ const email = "";
 const team = [
   {
     "name": "Ansh Ajaykumar Brahmbhatt",
-    "photo": "",
+    "photo": "assets/images/ansh.webp",
     "portfolio": "",
     "linkedin": "",
     "github": "",
@@ -20,7 +20,7 @@ const team = [
   },
   {
     "name": "Manas Maharshi",
-    "photo": "",
+    "photo": "assets/images/manas.webp",
     "portfolio": "",
     "linkedin": "",
     "github": "",
@@ -28,7 +28,7 @@ const team = [
   },
   {
     "name": "Divya Prakash Singh Chauhan",
-    "photo": "",
+    "photo": "assets/images/divya.webp",
     "portfolio": "",
     "linkedin": "",
     "github": "",
@@ -36,7 +36,7 @@ const team = [
   },
   {
     "name": "Uday Pratap Singh",
-    "photo": "",
+    "photo": "assets/images/uday.webp",
     "portfolio": "",
     "linkedin": "",
     "github": "",

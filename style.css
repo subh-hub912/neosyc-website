@@ -165,3 +165,8 @@ footer span { display:none }
 .side button { font-size:inherit }
  .screen:after { pointer-events:none }
 
+
+/* Keep the initials square on older browsers without aspect-ratio. */
+@supports not (aspect-ratio: 1 / 1) {
+  #members .avatar { height: 0; padding: 50% 0; }
+}
