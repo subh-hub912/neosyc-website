@@ -7,14 +7,14 @@ const team = [
     "photo": "assets/images/ansh.webp",
     "portfolio": " ",
     "linkedin": "",
-    "github": "",
+    "github": "https://github.com/ansh2050",
     "instagram": ""
   },
   {
     "name": "Subhanshu Kumar",
     "photo": "assets/images/founder.png",
-    "portfolio": "",
-    "linkedin": "",
+    "portfolio": "https://subh-hub912.github.io/subhanshu-portfolio/#work",
+    "linkedin": "https://www.linkedin.com/in/subhanshu-kumar-944518375/",
     "github": "https://subh-hub912.github.io/subhanshu-portfolio/#work",
     "instagram": ""
   },
@@ -29,17 +29,17 @@ const team = [
   {
     "name": "Divya Prakash Singh Chauhan",
     "photo": "assets/images/divya.webp",
-    "portfolio": "",
-    "linkedin": "",
-    "github": "",
+    "portfolio": "https://divyamchauhan.pages.dev/",
+    "linkedin": "https://www.linkedin.com/in/divyamchauhan2/",
+    "github": "https://github.com/Divyam-Chauhan",
     "instagram": ""
   },
   {
     "name": "Uday Pratap Singh",
     "photo": "assets/images/uday.webp",
-    "portfolio": "",
-    "linkedin": "",
-    "github": "",
+    "portfolio":https://udaypratapsingh.vercel.app/",
+    "linkedin": "https://www.linkedin.com/in/uday-pratap-singh-8a0a40375/",
+    "github": "https://github.com/Uday-6145",
     "instagram": ""
   }
 ];
