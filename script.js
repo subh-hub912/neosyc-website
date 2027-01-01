@@ -5,7 +5,7 @@ const team = [
   {
     "name": "Ansh Ajaykumar Brahmbhatt",
     "photo": "assets/images/ansh.webp",
-    "portfolio": "https://github.com/subh-hub912/neosyc-website/deployments/github-pages",
+    "portfolio": " ",
     "linkedin": "",
     "github": "",
     "instagram": ""
@@ -15,7 +15,7 @@ const team = [
     "photo": "assets/images/founder.png",
     "portfolio": "",
     "linkedin": "",
-    "github": "https://github.com/subh-hub912",
+    "github": "https://subh-hub912.github.io/subhanshu-portfolio/#work",
     "instagram": ""
   },
   {
