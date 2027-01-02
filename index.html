@@ -7,45 +7,60 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body id="home">
-<header><div class="wrap bar"><a href="#home"><img src="assets/images/neosyc.png" alt="Neosyc" class="logo"></a>
-<nav><a href="#home" class="active">Home</a><a href="#services">Services</a><a href="#work">Work</a><a href="#team">Team</a><a href="#faq">FAQs</a></nav><a class="btn light" href="#contact">Get Started</a><button id="toggle" aria-label="Menu" aria-expanded="false">☰</button></div></header>
-<main class="wrap">
+<a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a href="#home"><img src="assets/images/neosyc.png" alt="Neosyc" class="logo"></a>
+<nav id="navigation" aria-label="Main"><a href="#home" class="active">Home</a><a href="#services">Services</a><a href="#work">Work</a><a href="#team">Team</a><a href="#faq">FAQs</a></nav><a class="btn light" href="#contact">Get Started</a><button id="toggle" aria-controls="navigation" aria-label="Menu" aria-expanded="false">☰</button></div></header>
+<main class="wrap" id="main">
 
 <section class="hero split"><div><div class="question"><b>?</b> Still managing bookings by hand?</div>
-<h1>Websites<br>that turn<br><span>visits into<br><em>bookings.</em></span></h1>
+<h1><b>Websites</b> <b>that turn</b> <span><b>visits into</b> <em>bookings.</em></span></h1>
 <p>Neosyc builds websites, online stores and automated follow-ups for local businesses.</p>
 <div class="actions"><a class="btn" href="#contact">Start a project</a><a href="#work">See our work  →</a></div></div>
 <div class="screen">
-<div class="side"><strong>◈　 Neosyc　　 ⚙</strong><small>WORKFLOWS</small><button class="chosen">◴　Bookings</button><button>◇　Storefront</button><button>✧　Café offers</button><div>⚡　Studio demo<hr>▤　Database<hr>♧　Workspace</div></div>
-<div class="stage"><div class="toolbar"><span id="flow"></span><button id="play">▷　Run demo</button><i>✧</i></div>
-<svg viewBox="0 0 450 400" aria-hidden="true"><path d="M225 120V170" stroke="#159fff"/><path d="M225 213V232Q225 244 213 244H137Q125 244 125 256V289M225 232Q225 244 237 244H313Q325 244 325 256V289" stroke="#b745ec"/></svg>
+<div class="side"><strong>◈　 Neosyc　　 ⚙</strong><small>WORKFLOWS</small><button class="chosen">Bookings</button><button>Storefront</button><button>Café offers</button><div>⚡　Studio demo<hr>▤　Database<hr>♧　Workspace</div></div>
+<div class="stage"><div class="toolbar"><span id="flow"></span><button id="play">▶ Run demo</button><i>✧</i></div>
 <div id="nodes"></div><div class="log" aria-live="polite">Logs　　 Select a workflow to preview</div></div></div>
 </section>
-<div class="strip">Independent digital studio <span>Web design</span><span>Development</span><span>Automation</span></div>
-
-<section id="services"><label>⚙  Our services</label><h2>What we <span>build</span></h2><div id="features" class="grid"></div>
+<div class="strip" role="group" aria-label="Studio services">
+  <strong>Independent Digital Studio</strong>
+  <span>Web Design</span><span>Development</span><span>Automation</span><a href="#custom">Custom Solutions</a>
+</div>
+<section id="services"><span class="tag">⚙  Our services</span><h2>What we <span>build</span></h2><div id="features" class="grid"></div>
+<article id="custom">
+ <div><small>Custom Solutions</small><h3>Software built around how you work</h3>
+ <p>Still copying orders from WhatsApp into a spreadsheet? We build custom software for the steps your team handles by hand, from assigning a job to tracking its delivery.</p></div>
+ <a class="btn" href="#contact" id="consult">Request a one-on-one consultation ↗</a>
+</article>
 </section>
 
-<section id="work"><label>✧  Projects & concepts</label><h2>Selected <span>work</span></h2><div class="grid" id="cases"></div>
+<section id="work"><span class="tag">✧  Projects & concepts</span><h2>Selected <span>work</span></h2><article class="clinic">
+ <img src="assets/images/ekdant.webp" alt="Ekdant Dental and Implant Clinic entrance in Jagatpura" width="658" height="1020" loading="lazy">
+ <div><small>Website demo · Jagatpura, Jaipur</small>
+ <h3>Ekdant Dental Clinic</h3>
+ <p>Explore treatments, meet the dental team and request an appointment by WhatsApp with a preferred day and time.</p>
+ <a href="https://dentaldemo-9kw.pages.dev/" target="_blank" rel="noopener noreferrer">View website demo ↗</a></div>
+</article><div class="grid" id="cases"></div>
 </section>
 
-<section class="split process"><div><h2>From idea<br><span>to launch</span></h2><div id="steps"></div></div><div class="visual"><div id="phase"></div><p id="note"></p></div>
+<section class="split process" id="process" aria-labelledby="process-title">
+ <div><h2 id="process-title">From ideas<br><span>to launch</span></h2>
+ <button id="cycle" aria-controls="stage-panel">Pause rotation</button>
+ <div id="steps" role="group" aria-label="Project stages"></div></div>
+ <div class="visual" id="stage-panel"><h3 id="phase"></h3><p id="note"></p></div>
+</section>
+<section id="team"><span class="tag">✦  Our team</span><h2>Meet the people <span>behind Neosyc</span></h2><div id="members"></div>
 </section>
 
-<section id="team"><label>✦  Our team</label><h2>Meet the people <span>behind Neosyc</span></h2><div id="members"></div>
-</section>
-
-<section id="plans"><label>◇  Project scope</label><h2>Choose your <span>starting point</span></h2><div id="plansGrid" class="grid"></div>
+<section id="plans"><span class="tag">◇  Project scope</span><h2>Choose your <span>starting point</span></h2><div id="plansGrid" class="grid"></div>
 </section>
 
 <section id="faq"><h2>Frequently<br><span>asked questions</span></h2><div id="answers"></div>
 </section>
 
-<section class="split" id="contact"><div><h2>Let’s plan<br><span>your project</span></h2><p id="hint">Create a project brief to share with Neosyc. This saves a copy on your device.</p></div><form><input required name="client" placeholder="Your name or business" aria-label="Name or business"><select name="service" aria-label="Project type"></select><textarea name="brief" required rows="4" placeholder="What would you like to build?" aria-label="Project description"></textarea><button class="btn">Download brief ↓</button><output></output></form>
+<section class="split" id="contact"><div><h2>Let’s plan<br><span>your project</span></h2><p id="hint">Create a project brief to share with Neosyc. This saves a copy on your device.</p></div><form><input required name="client" placeholder="Your name or business" aria-label="Name or business"><select name="service" aria-label="Project type"></select><textarea name="brief" required rows="4" placeholder="What would you like to build?" aria-label="Project description"></textarea><button class="btn">Download brief ↓</button><output aria-live="polite"></output></form>
 </section>
 </main>
 <footer class="wrap bar"><img class="logo" alt="Neosyc" src="assets/images/neosyc.png"><span>Independent digital studio · India</span><a href="#home">Back to top ↑</a></footer>
-<dialog><button aria-label="Close">×</button><div></div><a href="#contact" class="btn">Start a project</a></dialog>
+<dialog aria-label="Project details"><button aria-label="Close">×</button><div></div><a href="#contact" class="btn">Start a project</a></dialog>
 <script src="script.js"></script>
 </body>
 </html>
